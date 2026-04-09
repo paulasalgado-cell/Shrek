@@ -1,0 +1,251 @@
+:root{
+    --verde-oscuro: #425800;
+    --verde-oliva: #94A727;
+    --cafe: #272618;
+    --beige: #E6D191;
+    --cafe-rojizo: #421C02;
+}
+
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+@media (min-width: 760px) {
+   
+}
+.indie-flower-regular {
+  font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html{
+    font-size: 62.5%;
+}
+body{
+    font-size: 16px;
+    font-family: "Indie Flower", cursive;
+    background-image: linear-gradient(to top, #424e1e 0%,#e9f3af 100% );
+}
+h1{
+    text-align: center;
+    font-size: 2rem;
+    width: 3.8rem;
+}
+
+h1,h2,h3{
+    text-align: center;
+    color: #425800;
+}
+span{
+    font-size: 2rem;
+}
+.titulo{
+    text-align: center;
+    font-size: 3.8rem;
+    color: var(--verde-oliva);
+}
+.titulo span{
+    font-size: 2rem;
+    color: var(--verde-oscuro);
+}
+
+.contenedor{
+    width: 120rem;
+    margin: 0 auto;
+}
+
+.nav-bg{
+    background-color: #421C02;
+}
+
+.navegacion-principal{
+    padding: 1rem;
+background-color: #94A727;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+   .navegacion-principal{
+    flex-direction: row;
+    justify-content: space-between;
+   }
+}
+
+.navegacion-principal a{
+color: #421C02;
+text-decoration: none;
+font-size: 2rem;
+font-weight: 900;
+}
+
+.navegacion-principal a:hover{
+color: #E6D191;
+background-color: #425800;
+font-size:  2rem;
+font-weight: 900;
+padding: 1rem;
+border-radius: 5px;
+}
+
+.hero{
+    background-image: url(../imagenes/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+    position:relative;
+    margin-bottom: 2rem;
+
+}
+
+.contenido-hero{
+    position:absolute;
+    background-color:#c57b0c5d;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-hero h2{
+    color:#421C02;
+}
+
+.contenido-hero .ubicacion{
+    display: flex;
+    align-items: flex-end;
+}
+
+.contenido-hero p{
+    color:#272618;
+}
+
+.boton {
+    background-color: var(--cafe-rojizo);
+    color: #E6D191;
+    padding: 1rem 3rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: .5rem;
+    width: 90%;
+    text-align: center;
+}
+.boton:hover{
+    background-color:#425800;
+    color: #421C02;
+}
+.sombra{
+    background-color:#E6D191;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.servicios{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 2rem;
+}
+.servicio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicio h3{
+    color: #425800;
+}
+
+.servicio p{
+    line-height: 2;
+    text-align: center;
+}
+.servicio .icono{
+    height: 15rem;
+    width: 15rem;
+    background-color: #272618;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.personajes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.personajes h3{
+    color: #425800;
+    text-align: center;
+}
+
+.personajes p{
+    line-height: 2;
+    text-align: justify;
+}
+.personajes .imagen-circular{
+    height: 15rem;
+    width: 15rem;
+    background-color: #272618;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imagen-circular {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.personajes{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2rem;
+}
+
+.mapa{
+    background-image: url(../imagenes/mapa\ shrek.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1000px;
+    position:relative;
+    margin-bottom: 1rem;
+
+}
+
+.contenido-mapa{
+    position:absolute;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-mapa h2{
+    color:#421C02;
+}
+
+.contenido-mapa .ubicacion{
+    display: flex;
+    align-items: flex-end;
+}
+
+.contenido-mapa p{
+    color:#272618;
+}
